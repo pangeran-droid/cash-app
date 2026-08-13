@@ -92,6 +92,14 @@ http://localhost/CashApp
 
 ---
 
+## Preview
+
+| Login | Register | Dashboard |
+|:---:|:---:|:---:|
+| <img src="assets/img/login.png" width="300"> | <img src="assets/img/register.png" width="300"> | <img src="assets/img/dashboard.png" width="300"> |
+
+---
+
 ## Export Tools
 
 | File | Function |
@@ -103,5 +111,3 @@ http://localhost/CashApp
 
 ## Lisensi
 **MIT**  
-
----

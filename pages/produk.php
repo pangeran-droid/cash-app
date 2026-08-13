@@ -96,7 +96,9 @@ $rows = $res->fetch_all(MYSQLI_ASSOC);
   <div class="container">
     <a class="navbar-brand text-white" href="dashboard.php">CashApp</a>
     <div>
-      <a class="btn btn-outline-light btn-sm" href="kasir.php">Kasir</a>
+      <a class="btn btn-outline-light btn-sm me-2" href="produk.php">Produk</a>
+      <a class="btn btn-outline-light btn-sm me-2" href="kasir.php">Kasir</a>
+      <a class="btn btn-outline-light btn-sm me-2" href="laporan.php">Laporan</a>
       <a class="btn btn-danger btn-sm" href="../auth/logout.php">Logout</a>
     </div>
   </div>

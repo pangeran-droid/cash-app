@@ -27,9 +27,20 @@ $query->close();
 <title>Laporan - CashApp</title>
 <link rel="icon" href="../assets/img/favicon.png" type="image/x-icon" title="Website Favicon">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>.bg-pos{background:#009688;color:#fff}</style>
 </head>
 <body>
-<nav class="navbar bg-pos p-2"><div class="container"><a class="navbar-brand text-white" href="dashboard.php">CashApp</a><a class="btn btn-outline-light btn-sm" href="../auth/logout.php">Logout</a></div></nav>
+<nav class="navbar bg-pos p-2">
+  <div class="container">
+    <a class="navbar-brand text-white" href="dashboard.php">CashApp</a>
+    <div>
+      <a class="btn btn-outline-light btn-sm me-2" href="produk.php">Produk</a>
+      <a class="btn btn-outline-light btn-sm me-2" href="kasir.php">Kasir</a>
+      <a class="btn btn-outline-light btn-sm me-2" href="laporan.php">Laporan</a>
+      <a class="btn btn-danger btn-sm" href="../auth/logout.php">Logout</a>
+    </div>
+  </div>
+</nav>
 
 <div class="container my-4">
   <h4>Laporan Penjualan</h4>
