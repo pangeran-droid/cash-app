@@ -63,8 +63,8 @@ To set up the structure, import the SQL file located at: `sql/create_database.sq
 
 **Clone the repository**
 ```bash
-git clone https://github.com/pangeran-droid/CashApp.git
-cd CashApp
+git clone https://github.com/pangeran-droid/cash-app.git
+cd cash-app
 ```
 
 **Install Composer dependencies** (Required for Exports)
