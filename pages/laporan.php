@@ -57,8 +57,8 @@ $query->close();
       <button class="btn btn-success">Tampilkan</button>
     </div>
     <div class="col-md-4 d-flex gap-2">
-      <a class="btn btn-danger" href="../export_laporan_pdf.php?tanggal_awal=<?= $tanggal_awal ?>&tanggal_akhir=<?= $tanggal_akhir ?>">Export PDF</a>
-      <a class="btn btn-success" href="../export_laporan_excel.php?tanggal_awal=<?= $tanggal_awal ?>&tanggal_akhir=<?= $tanggal_akhir ?>">Export Excel</a>
+      <a class="btn btn-danger" href="../export_laporan_pdf.php?tanggal_awal=<?= urlencode($tanggal_awal) ?>&tanggal_akhir=<?= urlencode($tanggal_akhir) ?>">Export PDF</a>
+      <a class="btn btn-success" href="../export_laporan_excel.php?tanggal_awal=<?= urlencode($tanggal_awal) ?>&tanggal_akhir=<?= urlencode($tanggal_akhir) ?>">Export Excel</a>
     </div>
   </form>
 
